@@ -2,11 +2,7 @@
 
 [![Hits](https://hits.sh/github.com/call-me-ZLP.svg?style=flat-square&label=Mannequin_mark&extraCount=20&color=fe7d37&labelColor=f69952&logo=Straw)](https://hits.sh/github.com/call-me-ZLP/)
 
-<img width="99" height="56" alt="Untitled498_20261115133024" src="https://github.com/user-attachments/assets/96ed4514-a74e-48da-bfaf-159d2ad55712" />
-<img width="99" height="56" alt="Untitled498_20261115133425" src="https://github.com/user-attachments/assets/920f751b-0a62-48c2-bee8-a0d804531d01" />
-<img width="99" height="56" alt="Untitled498_20261115133536" src="https://github.com/user-attachments/assets/a5bdd84a-5da6-4568-b35f-881f3461fd75" />
-
-<img width="696" height="585" alt="Untitled514_20261209102831" src="https://github.com/user-attachments/assets/1d542931-2b5f-4835-8b65-2430db815a78" />
+<img width="720" height="486" alt="bf590ea3912dcae192bd3a4d95a22bee" src="https://github.com/user-attachments/assets/783a3af6-0160-468f-b02b-79d3060604ae" />
 
 <img width="260" height="26" alt="dividers-009" src="https://github.com/user-attachments/assets/b286e6cf-da5d-4e9f-8b3b-1e63b91aadfd" />
 
