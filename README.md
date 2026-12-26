@@ -2,9 +2,9 @@
 
 [![Hits](https://hits.sh/github.com/gabugersnaillovelypeach.svg?style=flat-square&label=Easy&color=67af83&labelColor=009287)](https://hits.sh/github.com/gabugersnaillovelypeach/)
 
-<img width="720" height="486" alt="bf590ea3912dcae192bd3a4d95a22bee" src="https://github.com/user-attachments/assets/783a3af6-0160-468f-b02b-79d3060604ae" />
+<img width="736" height="736" alt="Untitled572_20261227043445" src="https://github.com/user-attachments/assets/a0c1caee-61ab-4865-a0a1-f2b16748f08c" />
 
-<img width="260" height="26" alt="dividers-009" src="https://github.com/user-attachments/assets/b286e6cf-da5d-4e9f-8b3b-1e63b91aadfd" />
+***
 
 <div align="center">
  
@@ -18,7 +18,8 @@ $\textcolor{#ebca88}{\text{★}}$ $\textcolor{#015588}{\text{𝔦'𝔪 𝔣𝔯�
 
 $\textcolor{#ebca88}{\text{★}}$ $\textcolor{#015589}{\text{𝔪𝔶 𝖞𝖚𝖒𝖊𝖘𝖍𝖎𝖕 𝖒𝖆𝖓𝖓𝖊𝖖𝖚𝖎𝖓 𝕸𝖆𝖗𝖐}}$
 
-<img width="214" height="200" alt="ddc9211bb27306a4ea973778c7620af7" src="https://github.com/user-attachments/assets/f33388de-80ec-463f-a4e3-bd7c5384cace" />
+<img width="198" height="112" alt="stamps-195" src="https://github.com/user-attachments/assets/657bbc42-a6eb-4a1f-b4a7-7f28c3527f3b" />
+
 
    <div align="center">
     
