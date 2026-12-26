@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Hits](https://hits.sh/github.com/call-me-ZLP.svg?style=flat-square&label=Mannequin_mark&extraCount=20&color=fe7d37&labelColor=f69952&logo=Straw)](https://hits.sh/github.com/call-me-ZLP/)
+[![Hits](https://hits.sh/github.com/gabugersnaillovelypeach.svg?style=flat-square&label=Easy&color=67af83&labelColor=009287)](https://hits.sh/github.com/gabugersnaillovelypeach/)
 
 <img width="720" height="486" alt="bf590ea3912dcae192bd3a4d95a22bee" src="https://github.com/user-attachments/assets/783a3af6-0160-468f-b02b-79d3060604ae" />
 
@@ -8,22 +8,22 @@
 
 <div align="center">
  
-$\textcolor{#FFD6AD}{\text{★}}$ $\textcolor{#FF8300}{\text{ℌ𝔢𝔩𝔩𝔬 𝔦'𝔪 𝖅𝕷𝕻 𝔬𝔯 𝖉𝖎𝖛𝖔𝖗𝖈𝖊𝖉}}$
+$\textcolor{#ebca88}{\text{★}}$ $\textcolor{#67af83}{\text{ℌ𝔢𝔩𝔩𝔬 𝔦'𝔪 𝖅𝕷𝕻 𝔬𝔯 𝖉𝖎𝖛𝖔𝖗𝖈𝖊𝖉}}$
 
-$\textcolor{#FFD6AD}{\text{★}}$ $\textcolor{#FF8300}{\text{𝔦'𝔪 𝔭𝔩𝔞𝔶𝔦𝔫𝔤 𝕽𝖔𝖇𝖑𝖔𝖝 𝔞𝔫𝔡 𝕻𝖔𝖓𝖞 𝖙𝖔𝖜𝖓 𝔤𝔞𝔪𝔢!}}$
+$\textcolor{#ebca88}{\text{★}}$ $\textcolor{#008387}{\text{𝔦'𝔪 𝔭𝔩𝔞𝔶𝔦𝔫𝔤 𝕽𝖔𝖇𝖑𝖔𝖝 𝔞𝔫𝔡 𝕻𝖔𝖓𝖞 𝖙𝖔𝖜𝖓 𝔤𝔞𝔪𝔢!}}$
 
-$\textcolor{#FFD6AD}{\text{★}}$ $\textcolor{#FF8300}{\text{𝔦𝔱'𝔰 𝔯𝔢𝔞𝔩𝔩𝔶 𝔥𝔞𝔯𝔡 𝔱𝔬 𝔴𝔯𝔦𝔱𝔢 𝔈𝔫𝔤𝔩𝔦𝔰𝔥 ℑ 𝔬𝔫𝔩𝔶 𝔴𝔯𝔦𝔱𝔢 𝔞 𝔩𝔦𝔱𝔱𝔩𝔢}}$
+$\textcolor{#ebca88}{\text{★}}$ $\textcolor{#006287}{\text{𝔦𝔱'𝔰 𝔯𝔢𝔞𝔩𝔩𝔶 𝔥𝔞𝔯𝔡 𝔱𝔬 𝔴𝔯𝔦𝔱𝔢 𝔈𝔫𝔤𝔩𝔦𝔰𝔥 ℑ 𝔬𝔫𝔩𝔶 𝔴𝔯𝔦𝔱𝔢 𝔞 𝔩𝔦𝔱𝔱𝔩𝔢}}$
 
-$\textcolor{#FFD6AD}{\text{★}}$ $\textcolor{#FF8300}{\text{𝔦'𝔪 𝔣𝔯𝔬𝔪 𝕸𝖆𝖑𝖆𝖞𝖘𝖎𝖆. 𝔦'𝔪 𝔤𝔬𝔬𝔡 𝔴𝔦𝔱𝔥 𝔪𝔶 𝖋𝖗𝖎𝖊𝖓𝖉}}$
+$\textcolor{#ebca88}{\text{★}}$ $\textcolor{#015588}{\text{𝔦'𝔪 𝔣𝔯𝔬𝔪 𝕸𝖆𝖑𝖆𝖞𝖘𝖎𝖆. 𝔦'𝔪 𝔤𝔬𝔬𝔡 𝔴𝔦𝔱𝔥 𝔪𝔶 𝖋𝖗𝖎𝖊𝖓𝖉}}$
 
-$\textcolor{#FFD6AD}{\text{★}}$ $\textcolor{#FF8300}{\text{𝔪𝔶 𝖞𝖚𝖒𝖊𝖘𝖍𝖎𝖕 𝖒𝖆𝖓𝖓𝖊𝖖𝖚𝖎𝖓 𝕸𝖆𝖗𝖐}}$
+$\textcolor{#ebca88}{\text{★}}$ $\textcolor{#015589}{\text{𝔪𝔶 𝖞𝖚𝖒𝖊𝖘𝖍𝖎𝖕 𝖒𝖆𝖓𝖓𝖊𝖖𝖚𝖎𝖓 𝕸𝖆𝖗𝖐}}$
 
 <img width="214" height="200" alt="ddc9211bb27306a4ea973778c7620af7" src="https://github.com/user-attachments/assets/f33388de-80ec-463f-a4e3-bd7c5384cace" />
 
    <div align="center">
     
  <details>
-<summary>🧡</summary> 
+<summary>💙</summary> 
 
 <img width="720" height="813" alt="Screenshot_2026-10-23-10-29-51-23" src="https://github.com/user-attachments/assets/6a34f805-9e5f-4276-ab3b-89ff81c82b5a" />
 
