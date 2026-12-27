@@ -4,7 +4,7 @@
 
 <img width="736" height="736" alt="Untitled572_20261227043445" src="https://github.com/user-attachments/assets/a0c1caee-61ab-4865-a0a1-f2b16748f08c" />
 
-***
+<img width="800" height="206" alt="994770f7dc887428bd65e2f1964cf69c" src="https://github.com/user-attachments/assets/959c4a6d-c202-4f7d-ab7a-2e80be0a8c50" />
 
 <div align="center">
  
@@ -18,8 +18,7 @@ $\textcolor{#ebca88}{\text{★}}$ $\textcolor{#015588}{\text{𝔦'𝔪 𝔣𝔯�
 
 $\textcolor{#ebca88}{\text{★}}$ $\textcolor{#015589}{\text{𝔪𝔶 𝖞𝖚𝖒𝖊𝖘𝖍𝖎𝖕 𝖒𝖆𝖓𝖓𝖊𝖖𝖚𝖎𝖓 𝕸𝖆𝖗𝖐}}$
 
-<img width="198" height="112" alt="stamps-195" src="https://github.com/user-attachments/assets/657bbc42-a6eb-4a1f-b4a7-7f28c3527f3b" />
-
+<img width="500" height="500" alt="139d3b5a1eb9a8aaa493f5ae7effefea" src="https://github.com/user-attachments/assets/11a81b95-b881-4f1e-a84b-27e301d0cad3" />
 
    <div align="center">
     
