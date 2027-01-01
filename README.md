@@ -7,10 +7,14 @@
 <img width="800" height="206" alt="994770f7dc887428bd65e2f1964cf69c" src="https://github.com/user-attachments/assets/959c4a6d-c202-4f7d-ab7a-2e80be0a8c50" />
 
 <div align="center">
-
-  </td>
- </tr>
-</table>
+<p  align="center">
+<table align="center">
+  <tr>
+    <td style="vertical-align: top;">
+     <div align="center">   
+        <br>
+        <br>
+              <br>
  
 $\textcolor{#ebca88}{\text{★}}$ $\textcolor{#67af83}{\text{ℌ𝔢𝔩𝔩𝔬 𝔦'𝔪 𝖅𝕷𝕻 𝔬𝔯 𝖉𝖎𝖛𝖔𝖗𝖈𝖊𝖉}}$
 
@@ -25,8 +29,9 @@ $\textcolor{#ebca88}{\text{★}}$ $\textcolor{#015589}{\text{𝔪𝔶 𝖞𝖚�
 <img width="500" height="500" alt="139d3b5a1eb9a8aaa493f5ae7effefea" src="https://github.com/user-attachments/assets/11a81b95-b881-4f1e-a84b-27e301d0cad3" />
 
 </td>
- </tr>
-  </table>
+  </tr>
+</table>
+<p  align="center">
 
    <div align="center">
     
