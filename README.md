@@ -15,7 +15,8 @@
         <br>
         <br>
               <br>
- 
+ <img width="480" height="360" alt="QSh4XH6Yy5u6rrbNYV" src="https://github.com/user-attachments/assets/6776ae48-f0d1-42e7-8b8e-329bff2e45ad" />
+
 $\textcolor{#ebca88}{\text{★}}$ $\textcolor{#67af83}{\text{ℌ𝔢𝔩𝔩𝔬 𝔦'𝔪 𝖅𝕷𝕻 𝔬𝔯 𝖉𝖎𝖛𝖔𝖗𝖈𝖊𝖉}}$
 
 $\textcolor{#ebca88}{\text{★}}$ $\textcolor{#008387}{\text{𝔦'𝔪 𝔭𝔩𝔞𝔶𝔦𝔫𝔤 𝕽𝖔𝖇𝖑𝖔𝖝 𝔞𝔫𝔡 𝕻𝖔𝖓𝖞 𝖙𝖔𝖜𝖓 𝔤𝔞𝔪𝔢!}}$
