@@ -26,12 +26,12 @@ $\textcolor{#ebca88}{\text{★}}$ $\textcolor{#015588}{\text{𝔦'𝔪 𝔣𝔯�
 
 $\textcolor{#ebca88}{\text{★}}$ $\textcolor{#015589}{\text{𝔪𝔶 𝖞𝖚𝖒𝖊𝖘𝖍𝖎𝖕 𝖒𝖆𝖓𝖓𝖊𝖖𝖚𝖎𝖓 𝕸𝖆𝖗𝖐}}$
 
-<img width="500" height="500" alt="139d3b5a1eb9a8aaa493f5ae7effefea" src="https://github.com/user-attachments/assets/11a81b95-b881-4f1e-a84b-27e301d0cad3" />
-
 </td>
   </tr>
 </table>
 <p  align="center">
+
+<img width="500" height="500" alt="139d3b5a1eb9a8aaa493f5ae7effefea" src="https://github.com/user-attachments/assets/11a81b95-b881-4f1e-a84b-27e301d0cad3" />
 
    <div align="center">
     
